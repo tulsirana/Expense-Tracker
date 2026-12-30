@@ -1,0 +1,8 @@
+type,amount,category,date
+income,10000.0,Income,2026-12-29
+expense,200.0,fair,2026-12-29
+expense,3000.0,shopping,2026-12-29
+income,25000.0,,2026-12-29
+expense,700.0,fair,2026-12-29
+expense,600.0,gst,2026-12-29
+expense,4500.0,shopping,2026-12-29
